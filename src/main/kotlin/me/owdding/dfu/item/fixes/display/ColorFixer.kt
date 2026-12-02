@@ -1,6 +1,5 @@
 package me.owdding.dfu.item.fixes.display
 
-import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap
 import me.owdding.dfu.item.DataComponentFixer
 import net.minecraft.core.component.DataComponentType
 import net.minecraft.core.component.DataComponents

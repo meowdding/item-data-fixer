@@ -1,4 +1,3 @@
-//~identifier
 package me.owdding.dfu.item.fixes
 
 import me.owdding.dfu.item.DataComponentFixer

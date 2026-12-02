@@ -4,7 +4,7 @@ kotlin = "2.2.0"
 gson = "2.12.1"
 ksp = "2.2.10-2.0.2"
 
-stonecutter = "0.7.10"
+stonecutter = "0.10"
 
 [libraries]
 gson = { module = "com.google.code.gson:gson", version.ref = "gson" }

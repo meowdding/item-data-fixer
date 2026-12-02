@@ -3,8 +3,8 @@ import org.gradle.kotlin.dsl.support.serviceOf
 
 plugins {
     id("dev.kikugie.stonecutter")
-    id("fabric-loom") version "1.14-SNAPSHOT" apply false
-    id("net.fabricmc.fabric-loom") version "1.14-SNAPSHOT" apply false
+    id("fabric-loom") version "1.19.7" apply false
+    id("net.fabricmc.fabric-loom") version "1.19.7" apply false
     `maven-publish`
 }
 stonecutter active "26.4"

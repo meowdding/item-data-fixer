@@ -1,4 +1,3 @@
-//~identifier
 package me.owdding.dfu.item
 
 import net.minecraft.resources.Identifier

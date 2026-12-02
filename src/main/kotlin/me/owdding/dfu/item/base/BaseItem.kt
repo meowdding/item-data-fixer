@@ -84,7 +84,7 @@ object BaseItem {
         registerNormal(33, Items.PISTON)
         registerNormal(34, Items.PISTON) // piston head
         registerNormal(36, Items.PISTON) // piston extension
-        //? >= 26.2 {
+        //? if >= 26.2 {
         registerComplex(35, 0, Items.WOOL.white)
         registerComplex(35, 1, Items.WOOL.orange)
         registerComplex(35, 2, Items.WOOL.magenta)
@@ -191,7 +191,7 @@ object BaseItem {
         registerNormal(92, Items.CAKE)
         registerNormal(93, Items.REPEATER)
         registerNormal(94, Items.REPEATER) // powered repeater
-        //? >= 26.2 {
+        //? if >= 26.2 {
         registerComplex(95, 0, Items.STAINED_GLASS.white)
         registerComplex(95, 1, Items.STAINED_GLASS.orange)
         registerComplex(95, 2, Items.STAINED_GLASS.magenta)
@@ -312,7 +312,7 @@ object BaseItem {
         registerNormal(156, Items.QUARTZ_STAIRS)
         registerNormal(157, Items.ACTIVATOR_RAIL)
         registerNormal(158, Items.DROPPER)
-        //? >= 26.2 {
+        //? if >= 26.2 {
         registerComplex(159, 0, Items.DYED_TERRACOTTA.white)
         registerComplex(159, 1, Items.DYED_TERRACOTTA.orange)
         registerComplex(159, 2, Items.DYED_TERRACOTTA.magenta)
@@ -393,7 +393,7 @@ object BaseItem {
         registerComplex(168, 2, Items.DARK_PRISMARINE)
         registerNormal(169, Items.SEA_LANTERN)
         registerNormal(170, Items.HAY_BLOCK)
-        //? >= 26.2 {
+        //? if >= 26.2 {
         registerComplex(171, 0, Items.CARPET.white)
         registerComplex(171, 1, Items.CARPET.orange)
         registerComplex(171, 2, Items.CARPET.magenta)
@@ -437,7 +437,7 @@ object BaseItem {
         registerComplex(175, 3, Items.LARGE_FERN)
         registerComplex(175, 4, Items.ROSE_BUSH)
         registerComplex(175, 5, Items.PEONY)
-        //? >= 26.2 {
+        //? if >= 26.2 {
         registerNormal(176, Items.BANNER.white) // standing banner
         registerNormal(177, Items.BANNER.white) // wall banner
         //?} else {
@@ -562,7 +562,7 @@ object BaseItem {
         registerComplex(350, 0, Items.COOKED_COD)
         registerComplex(350, 1, Items.COOKED_SALMON)
         registerComplex(351, 0, Items.INK_SAC)
-        //? >= 26.2 {
+        //? if >= 26.2 {
         registerComplex(351, 1, Items.DYE.red)
         registerComplex(351, 2, Items.DYE.green)
         //?} else {
@@ -571,7 +571,7 @@ object BaseItem {
          *///?}
         registerComplex(351, 3, Items.COCOA_BEANS)
         registerComplex(351, 4, Items.LAPIS_LAZULI)
-        //? >= 26.2 {
+        //? if >= 26.2 {
         registerComplex(351, 5, Items.DYE.purple)
         registerComplex(351, 6, Items.DYE.cyan)
         registerComplex(351, 7, Items.DYE.lightGray)
@@ -598,7 +598,7 @@ object BaseItem {
         registerNormal(352, Items.BONE)
         registerNormal(353, Items.SUGAR)
         registerNormal(354, Items.CAKE)
-        //? >= 26.2 {
+        //? if >= 26.2 {
         registerComplex(26, 0, Items.BED.white)
         registerComplex(26, 1, Items.BED.orange)
         registerComplex(26, 2, Items.BED.magenta)
@@ -788,7 +788,7 @@ object BaseItem {
         registerNormal(422, Items.COMMAND_BLOCK_MINECART)
         registerNormal(423, Items.MUTTON)
         registerNormal(424, Items.COOKED_MUTTON)
-        //? >= 26.2 {
+        //? if >= 26.2 {
         registerComplex(425, 15, Items.BANNER.white)
         registerComplex(425, 14, Items.BANNER.orange)
         registerComplex(425, 13, Items.BANNER.magenta)
