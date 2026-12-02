@@ -828,6 +828,30 @@ object BaseItem {
         registerNormal(429, Items.JUNGLE_DOOR)
         registerNormal(430, Items.ACACIA_DOOR)
         registerNormal(431, Items.DARK_OAK_DOOR)
+
+
+        // https://discord.com/channels/720585022624628797/860598171368423445/1577539267909918761
+        registerNormal(501, Items.COPPER_SWORD)
+        registerNormal(502, Items.COPPER_SHOVEL)
+        registerNormal(503, Items.COPPER_PICKAXE)
+        registerNormal(504, Items.COPPER_AXE)
+        registerNormal(505, Items.COPPER_HOE)
+        registerNormal(506, Items.COPPER_HELMET)
+        registerNormal(507, Items.COPPER_CHESTPLATE)
+        registerNormal(508, Items.COPPER_LEGGINGS)
+        registerNormal(509, Items.COPPER_BOOTS)
+
+        registerNormal(510, Items.NETHERITE_SWORD)
+        registerNormal(511, Items.NETHERITE_SHOVEL)
+        registerNormal(512, Items.NETHERITE_PICKAXE)
+        registerNormal(513, Items.NETHERITE_AXE)
+        registerNormal(514, Items.NETHERITE_HOE)
+        registerNormal(515, Items.NETHERITE_HELMET)
+        registerNormal(516, Items.NETHERITE_CHESTPLATE)
+        registerNormal(517, Items.NETHERITE_LEGGINGS)
+        registerNormal(518, Items.NETHERITE_BOOTS)
+
+
         registerNormal(2256, Items.MUSIC_DISC_13)
         registerNormal(2257, Items.MUSIC_DISC_CAT)
         registerNormal(2258, Items.MUSIC_DISC_BLOCKS)
