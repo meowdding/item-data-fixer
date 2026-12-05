@@ -3,7 +3,9 @@
 package me.owdding.dfu.item.base
 
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap
+import me.owdding.dfu.item.LegacyDataFixer.prettyPrint
 import me.owdding.dfu.item.MeowddingItemDfu
+import me.owdding.dfu.item.utils.getStringOrNull
 import net.minecraft.core.component.DataComponentPatch
 import net.minecraft.core.component.DataComponents
 import net.minecraft.nbt.CompoundTag
@@ -960,12 +962,19 @@ object BaseItem {
 
     private val blankEggModel = MeowddingItemDfu.id("blank_spawn_egg")
 
-    fun getBase(tag: CompoundTag): Triple<Item, Int, DataComponentPatch.Builder>? {
+    fun getBase(tag: CompoundTag): Triple<Item, Int, DataComponentPatch.Builder> {
         val id = tag.getIntOr("id", 0)
         val meta = tag.getIntOr("Damage", 0)
         val count = tag.getIntOr("Count", 1)
 
-        val item = this.items[id][meta] ?: return null
+        val item = this.items[id][meta] ?: run {
+            MeowddingItemDfu.error(
+                "Base item not found for ${tag.getStringOrNull("id")} (${tag.getStringOrNull("Damage")})\n${
+                    prettyPrint(tag)
+                }"
+            )
+            Items.BARRIER
+        }
 
         tag.remove("id")
         tag.remove("Damage")

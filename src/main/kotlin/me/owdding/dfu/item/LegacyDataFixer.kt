@@ -35,7 +35,7 @@ object LegacyDataFixer {
         RemoveFixer("AttributeModifiers"),
     )
 
-    fun fromTag(tag: Tag): ItemStack? {
+    fun fromTag(tag: Tag): ItemStack {
         if (tag !is CompoundTag) {
             return ItemStack.EMPTY
         }
@@ -43,15 +43,6 @@ object LegacyDataFixer {
         if (tag.isEmpty) return ItemStack.EMPTY
 
         val base = BaseItem.getBase(tag)
-
-        if (base == null) {
-            MeowddingItemDfu.error(
-                "Base item not found for ${tag.getStringOrNull("id")} (${tag.getStringOrNull("Damage")})\n${
-                    prettyPrint(tag)
-                }"
-            )
-            return null
-        }
 
         val (item, count, builder) = base
 
@@ -112,7 +103,8 @@ object LegacyDataFixer {
             set(dataType, type)
         }?.isSuccess == true
 
-    private fun prettyPrint(tag: Tag): String = buildString {
+
+    fun prettyPrint(tag: Tag): String = buildString {
         prettyPrint(tag, 0, true)
     }
 
