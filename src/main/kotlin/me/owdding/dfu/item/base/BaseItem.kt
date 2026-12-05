@@ -961,26 +961,27 @@ object BaseItem {
     }
 
     private val blankEggModel = MeowddingItemDfu.id("blank_spawn_egg")
+    private val missingItem = MeowddingItemDfu.id("blank_spawn_egg")
 
     fun getBase(tag: CompoundTag): Triple<Item, Int, DataComponentPatch.Builder> {
         val id = tag.getIntOr("id", 0)
         val meta = tag.getIntOr("Damage", 0)
         val count = tag.getIntOr("Count", 1)
 
-        val item = this.items[id][meta] ?: run {
-            MeowddingItemDfu.error(
-                "Base item not found for ${tag.getStringOrNull("id")} (${tag.getStringOrNull("Damage")})\n${
-                    prettyPrint(tag)
-                }"
-            )
-            Items.BARRIER
-        }
-
+        val item = this.items[id][meta]
         tag.remove("id")
         tag.remove("Damage")
         tag.remove("Count")
 
         return when {
+            item == null -> {
+                Triple(
+                    Items.BARRIER,
+                    count,
+                    DataComponentPatch.builder().set(DataComponents.ITEM_MODEL, missingItem),
+                )
+            }
+
             item === Items.POTION -> BasePotionItem.getBase(meta, tag.getCompound("tag").getOrNull()).let { (item, contents) ->
                 Triple(
                     item,
