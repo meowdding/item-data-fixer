@@ -968,7 +968,14 @@ object BaseItem {
         val meta = tag.getIntOr("Damage", 0)
         val count = tag.getIntOr("Count", 1)
 
-        val item = this.items[id][meta]
+        val item = this.items[id][meta]?: run {
+            MeowddingItemDfu.error(
+                "Base item not found for ${tag.getStringOrNull("id")} (${tag.getStringOrNull("Damage")})\n${
+                    prettyPrint(tag)
+                }"
+            )
+            null
+        }
         tag.remove("id")
         tag.remove("Damage")
         tag.remove("Count")
