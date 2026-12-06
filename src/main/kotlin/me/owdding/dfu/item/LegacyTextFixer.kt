@@ -58,8 +58,6 @@ object LegacyTextFixer {
 
                 val readStringUntil = readUntil(CONTROL_CHAR)
                 append(Component.literal(readStringUntil).withStyle(last))
-
-                last = EMPTY
             }
         }
     }
