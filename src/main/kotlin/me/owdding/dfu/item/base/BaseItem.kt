@@ -1143,7 +1143,6 @@ object BaseItem {
         registerNormal(3439, Items.CUT_COPPER_SLAB.waxed.exposed) //
         registerNormal(3440, Items.CUT_COPPER_SLAB.waxed.weathered) //
         registerNormal(3441, Items.CUT_COPPER_SLAB.waxed.oxidized) //
-        registerNormal(3442, Items.COPPER_CHEST.weathering.unaffected) //
         registerNormal(3450, Items.RAW_COPPER_BLOCK)
         registerNormal(3451, Items.RAW_GOLD_BLOCK)
         registerNormal(3452, Items.RAW_IRON_BLOCK)
