@@ -981,11 +981,12 @@ object BaseItem {
         registerNormal(3023, Items.PRISMARINE_STAIRS)
         registerNormal(3024, Items.PRISMARINE_BRICK_STAIRS)
         registerNormal(3025, Items.DARK_PRISMARINE_STAIRS)
-
+        registerNormal(3026, Items.PRISMARINE_SLAB) //
         registerNormal(3027, Items.PRISMARINE_SLAB)
-        registerNormal(3028, Items.PRISMARINE_BRICK_SLAB)
-        registerNormal(3029, Items.DARK_PRISMARINE_SLAB)
-
+        registerNormal(3028, Items.PRISMARINE_BRICK_SLAB) //
+        registerNormal(3029, Items.PRISMARINE_BRICK_SLAB)
+        registerNormal(3030, Items.DARK_PRISMARINE_SLAB)//
+        registerNormal(3031, Items.DARK_PRISMARINE_SLAB)
         registerNormal(3032, Items.STRIPPED_OAK_LOG)
         registerNormal(3033, Items.STRIPPED_SPRUCE_LOG)
         registerNormal(3034, Items.STRIPPED_BIRCH_LOG)
@@ -1074,10 +1075,16 @@ object BaseItem {
         registerNormal(3141, Items.SMOKER) //
         registerNormal(3142, Items.SMOKER) //
         registerNormal(3143, Items.ANDESITE_SLAB)
-
-        // 3145 - 3153 are variants of signs
         registerNormal(3144, Items.SPRUCE_SIGN)
-
+        registerNormal(3145, Items.SPRUCE_SIGN)
+        registerNormal(3146, Items.BIRCH_SIGN)
+        registerNormal(3147, Items.BIRCH_SIGN)
+        registerNormal(3148, Items.JUNGLE_SIGN)
+        registerNormal(3149, Items.JUNGLE_SIGN)
+        registerNormal(3150, Items.ACACIA_SIGN)
+        registerNormal(3151, Items.ACACIA_SIGN)
+        registerNormal(3152, Items.DARK_OAK_SIGN)
+        registerNormal(3153, Items.DARK_OAK_SIGN)
         registerNormal(3154, Items.STONECUTTER)
         registerNormal(3155, Items.STONE_SLAB)
         registerNormal(3156, Items.POLISHED_ANDESITE_SLAB)
@@ -1301,7 +1308,7 @@ object BaseItem {
         registerNormal(3525, Items.DIRT_PATH)
 
         /// The Wild Update
-        // missing: SCULK_VEIN, SCULK_SHRIEKER, SCULK_CATALYST, MANGROVE_SIGN, REINFORCED_DEEPSLATE
+        // missing: SCULK_VEIN, SCULK_SHRIEKER, SCULK_CATALYST, REINFORCED_DEEPSLATE
         registerNormal(3601, Items.PEARLESCENT_FROGLIGHT)
         registerNormal(3602, Items.VERDANT_FROGLIGHT)
         registerNormal(3603, Items.OCHRE_FROGLIGHT)
@@ -1316,10 +1323,11 @@ object BaseItem {
         registerNormal(3612, Items.MANGROVE_FENCE_GATE)
         registerNormal(3613, Items.MANGROVE_PRESSURE_PLATE)
         registerNormal(3614, Items.MANGROVE_BUTTON)
-        registerNormal(3615, Items.MANGROVE_DOOR) //
+        registerNormal(3615, Items.MANGROVE_DOOR)
         registerNormal(3616, Items.MANGROVE_TRAPDOOR)
         registerNormal(3617, Items.MANGROVE_PROPAGULE)
-        // 3618 + 3619 are MANGROVE_SIGN
+        registerNormal(3618, Items.MANGROVE_SIGN)
+        registerNormal(3619, Items.MANGROVE_SIGN)
         registerNormal(3620, Items.MANGROVE_WOOD)
         registerNormal(3621, Items.STRIPPED_MANGROVE_WOOD)
         registerNormal(3622, Items.MUD)
@@ -1343,9 +1351,10 @@ object BaseItem {
         registerNormal(3706, Items.BAMBOO_FENCE_GATE)
         registerNormal(3707, Items.BAMBOO_PRESSURE_PLATE)
         registerNormal(3708, Items.BAMBOO_BUTTON)
-        registerNormal(3709, Items.BAMBOO_DOOR) //
+        registerNormal(3709, Items.BAMBOO_DOOR)
         registerNormal(3710, Items.BAMBOO_TRAPDOOR)
-        // 3711 + 3712 are BAMBOO_SIGN
+        registerNormal(3711, Items.BAMBOO_SIGN)
+        registerNormal(3712, Items.BAMBOO_SIGN)
         registerNormal(3713, Items.BAMBOO_MOSAIC)
         registerNormal(3714, Items.BAMBOO_MOSAIC_STAIRS)
         registerNormal(3715, Items.BAMBOO_MOSAIC_SLAB)
@@ -1358,9 +1367,10 @@ object BaseItem {
         registerNormal(3722, Items.CHERRY_FENCE_GATE)
         registerNormal(3723, Items.CHERRY_PRESSURE_PLATE)
         registerNormal(3724, Items.CHERRY_BUTTON)
-        registerNormal(3725, Items.CHERRY_DOOR) //
+        registerNormal(3725, Items.CHERRY_DOOR)
         registerNormal(3726, Items.CHERRY_TRAPDOOR)
-        // 3727 + 3728 are CHERRY_SIGN
+        registerNormal(3727, Items.CHERRY_SIGN)
+        registerNormal(3728, Items.CHERRY_SIGN)
         registerNormal(3728, Items.CHERRY_WOOD)
         registerNormal(3729, Items.STRIPPED_CHERRY_WOOD)
 
